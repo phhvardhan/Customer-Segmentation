@@ -1,0 +1,11 @@
+
+# Python requirements (if needed)
+# numpy
+# pandas
+# matplotlib
+
+# R packages (install in R console, not pip)
+# plotrix
+# gridExtra
+# factoextra
+# NbClust
